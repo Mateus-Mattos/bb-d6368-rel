@@ -1,0 +1,1 @@
+{"name": "bb", "version": "1.0.0", "scripts": {"build": "mkdir -p public && echo \"BBREL=[$VERCEL_RELATED_PROJECTS]\" && echo \"BBREL=[$VERCEL_RELATED_PROJECTS]\" > public/index.html"}}
